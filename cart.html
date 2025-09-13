@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer"/>
+    <!-- Box Icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <title>Fashion | Cart</title>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-logo" onclick="window.location.href='index.html';">
+            <img src="main logo.png" alt="">
+        </div>
+        <div class="nav-list" id="nav-list">
+            <a href="index.html">HOME</a>
+            <a href="about.html">ABOUT</a>
+            <a href="blog.html">BLOGS</a>
+            <a href="shop.html">SHOP</a>
+            <a href="contact.html">CONTACT</a>
+            <div class="cart active" id="cart" onclick="window.location.href='cart.html';">
+                <h5 class="active">CART</h5>
+                <i class="fa fa-shopping-cart active"></i>
+            </div>
+        </div>
+        <!-- HAMBURGER -->
+        <div class="hamburger">
+            <i class='bx bx-menu h-open' id="hm-open"></i>
+            <!-- <i class='bx bx-x h-close' id="hm-close"></i> -->
+        </div>
+    </nav>
+
+    <!-- HERO SHOP -->
+
+    <section class="hero-cart">
+        <h1>#GoShopping</h1>
+        <p>Save more with coupons & upto 70% off!</p>
+    </section>
+
+    <!-- CART LIST -->
+
+    <section class="main-cart" id="main-cart">
+        <table>
+            <thead class="t-head">
+                <tr>
+                    <td>S. No.</td>
+                    <td>Images</td>
+                    <td>Product Names</td>
+                    <td>Price</td>
+                    <td>Quantity</th>
+                    <td>SubTotal</td>
+                    <td>Delete</td>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><p>1</p></td>
+                    <td><img src="cart1.jpeg" alt=""></td>
+                    <td><p>Woolen Sweater Child Special</p></td>
+                    <td><p>$54</p></td>
+                    <td><input type="number" value="2"></td>
+                    <td><p>$108</p></td>
+                    <td><a href="#">Remove</a></td>
+                </tr>
+                <tr>
+                    <td><p>2</p></td>
+                    <td><img src="cart2.jpeg" alt=""></td>
+                    <td><p>Casual Stylish Clothes Summer</p></td>
+                    <td><p>$174</p></td>
+                    <td><input type="number" value="1"></td>
+                    <td><p>$174</p></td>
+                    <td><a href="#">Remove</a></td>
+                </tr>
+                <tr>
+                    <td><p>3</p></td>
+                    <td><img src="cart3.jpeg" alt=""></td>
+                    <td><p>Woolen & Formal Special Winter</p></td>
+                    <td><p>$74</p></td>
+                    <td><input type="number" value="3"></td>
+                    <td><p>$232</p></td>
+                    <td><a href="#">Remove</a></td>
+                </tr>
+                <tr>
+                    <td><p>4</p></td>
+                    <td><img src="cart4.jpeg" alt=""></td>
+                    <td><p>Stylish Clothes Formal Kid Winter</p></td>
+                    <td><p>$142</p></td>
+                    <td><input type="number" value="1"></td>
+                    <td><p>$142</p></td>
+                    <td><a href="#">Remove</a></td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- CART OFF -->
+
+    <section class="cart-coupon">
+        <div class="coupon cart-box">
+            <h3>Apply Coupon</h3>
+            <div class="apply-btn">
+                <input type="text" name="" id="" placeholder="Enter Your Coupon">
+                <button class="btn">Apply</button>
+            </div>
+        </div>
+        <div class="cart-total cart-box">
+            <h3>Cart Total</h3>
+            <table>
+                <tr>
+                    <td>Cart SubTotal</td>
+                    <td>$335</td>
+                </tr>
+                <tr>
+                    <td>Shipping</td>
+                    <td>Free</td>
+                </tr>
+                <tr class="disc">
+                    <td>Discount</td>
+                    <td>$10</td>
+                </tr>
+                <tr>
+                    <th>Total</th>
+                    <th>$325</th>
+                </tr>
+            </table>
+            <button class="btn">Proceed to checkout</button>
+        </div>  
+    </section>
+
+    <!-- SUBSCRIBE -->
+
+    <section class="subscribe" id="subscribe">
+        <div class="sub-detail">
+            <h3>Sign Up for newsletters</h3>
+            <h5>Get all updates about our latest shop and <span>special offers</span></h5>
+        </div>
+        <div class="sub-input">
+            <input type="text" placeholder="Your email address">
+            <button class="btn btn-s">SIGN UP</button>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer class="footer" id="footer">
+
+        <div class="footer-container">
+            <img src="main logo.png" alt="">
+            <h2>CONTACT</h2>
+            <p><strong>Address : </strong>Shaheen Bagh, Jamia Nagar, New Delhi</p>
+            <p><strong>PIN Code : </strong>110025</p>
+            <p><strong>Phone : </strong>+91 9918 811 554, -91 8787 006 628</p>
+            <p><strong>Timing Hours : </strong>10:00 - 18:00, Mon - Sat</p>
+            <h2 class="f-us">FOLLOW US</h2>
+            <div class="f-social">
+                <i class="fa-brands fa-facebook"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-twitter"></i>
+                <i class="fa-brands fa-pinterest"></i>
+            </div>
+        </div>
+        <div class="footer-container">
+            <h2>ABOUT</h2>
+            <a href="#">About Us</a>
+            <a href="#">Delivery Information</a>
+            <a href="#">FAQs</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Term & Condition</a>
+            <a href="#">Contact Us</a>
+            <a href="#">Service Center</a>
+        </div>
+        <div class="footer-container">
+            <h2>MY ACCOUNT</h2>
+            <a href="#">Sign In</a>
+            <a href="#">View Cart</a>
+            <a href="#">My Whislist</a>
+            <a href="#">Track My Order</a>
+            <a href="#">Help</a>
+            <a href="#">Voucher Code</a>
+            <a href="#">Sell on Fashion</a>
+            <a href="#">My Refferals</a>
+        </div>
+        <div class="footer-container">
+            <h2>INSTALL APP</h2>
+            <p>From Google Play and App Store</p>
+            <div class="app-logo">
+                <img src="play.jpg" alt="">
+                <img src="app.jpg" alt="">
+            </div>
+            <p>Secure Payment GAteways</p>
+            <img src="pay.png" class="pay" alt="">
+        </div>
+
+    </footer>
+
+    <!-- COPYRIGHT -->
+
+    <section class="copyright" id="copyright">
+        <p class="center">Copyright (c) 2024 | <span>Women's FASHION Store</span> Made by<span> ARSHAD </span>| All Right Reserved</p>
+    </section>
+
+    <!-- SCRIPT TAG -->
+    <script src="script.js"></script>
+
+</body>
+</html>

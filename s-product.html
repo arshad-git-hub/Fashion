@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer"/>
+    <!-- Box Icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <title>Fashion | S-Product</title>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-logo" onclick="window.location.href='index.html';">
+            <img src="main logo.png" alt="">
+        </div>
+        <div class="nav-list" id="nav-list">
+            <a href="index.html">HOME</a>
+            <a href="about.html">ABOUT</a>
+            <a href="blog.html">BLOGS</a>
+            <a href="shop.html" class="active">SHOP</a>
+            <a href="contact.html">CONTACT</a>
+            <div class="cart" id="cart">
+                <h5>CART</h5>
+                <i class="fa fa-shopping-cart"></i>
+            </div>
+        </div>
+        <!-- HAMBURGER -->
+        <div class="hamburger">
+            <i class='bx bx-menu h-open' id="hm-open"></i>
+            <!-- <i class='bx bx-x h-close' id="hm-close"></i> -->
+        </div>
+    </nav>
+
+    <!-- SINGLE PRODUCT-->
+
+    <section class="s-product">
+
+        <div class="s-pro-img sp-box">
+            <div class="s-pro-multi">
+                <img src="single-p1.jpeg" alt="Product 1" class="small-img">
+                <img src="single-p2.jpeg" alt="Product 2" class="small-img">
+                <img src="single-p3.jpeg" alt="Product 3" class="small-img">
+                <img src="single-p4.jpeg" alt="Product 4" class="small-img">
+            </div>
+            <div class="s-pro-single">
+                <img src="single-p1.jpeg" alt="Product Main" id="main-img">
+            </div>
+        </div>
+        
+        <div class="s-pro-details sp-box">
+            <h5>Home / T-Shirt</h5>
+            <h3>Formal Kids Cotton Blend Black T-Shirt</h2>
+            <h4>138$</h4>
+            <div class="rating">
+                <div class="rate">
+                    <p>4.2</p>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <h5>21,668 ratings and 1,372 reviews</p>
+            </div>
+            <select name="" id="">
+                <option value="">Select Size</option>
+                <option value="">S</option>
+                <option value="">M</option>
+                <option value="">L</option>
+                <option value="">XL</option>
+                <option value="">XXL</option>
+            </select>
+            <div class="add-cart">
+                <input type="number" value="1">
+                <button class="btn">Add to Cart</button>
+            </div>
+            <div class="coupon">
+                <i class="fa-solid fa-ticket-simple"></i>
+                <p><strong>Partner Offer </strong>Earn upto 10% dis. on very purchase of Men's Clothing products <a href="#">Know More</a></p>
+            </div>
+            <h5>Product Details</h5>
+            <p class="det">Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempora, earum illum! Aliquam aspernatur sapiente ex pariatur enim sunt. Officia, obcaecati ab labore magni suscipit quaerat delectus libero vel id sapiente nostrum harum earum assumenda dolores ducimus facere eius et sint inventore vo onsequatur recusandae autem itaque laudantium. Debitis nihil natus ut eaque quibusdam voluptatem laudantium repellendus id asperiores laboriosam. Eligendi nisi qui mollitia autem quo reiciendis, rerum, quam, tempora provident alias cupiditate officiis.</p>
+        </div>
+
+    </section>
+    
+    <!-- FEATURED PRODUCTS -->
+
+    <section class="featured s-pro-featured" id="featured">
+        <h1>#featured <span>Products</span></h1>
+        <p class="grey">Summer Collection New Modern Design</p>
+        <div class="f-container">
+            <div class="f-box" onclick="window.location.href='s-product.html';">
+                <div class="f-img f-img-1">
+                </div>
+                <p>adidas</p>
+                <h5>Formal Kids cloth</h5>
+                <div class="f-star">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                </div>
+                <h4>₹649</h4>
+                <i class="fa-solid fa-heart like-btn"></i>
+                <div class="f-cart">
+                    <h5>Add to Cart</h5>
+                </div>
+            </div>
+            <div class="f-box" onclick="window.location.href='s-product.html';">
+                <div class="f-img f-img-2">
+                </div>
+                <p>Puma</p>
+                <h5>Casual Baby Frock</h5>
+                <div class="f-star">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <h4>₹1099</h4>
+                <i class="fa-solid fa-heart like-btn"></i>
+                <div class="f-cart">
+                    <h5>Add to Cart</h5>
+                </div>
+            </div>
+            <div class="f-box" onclick="window.location.href='s-product.html';">
+                <div class="f-img f-img-3">
+                </div>
+                <p>adidas</p>
+                <h5>Formal Kids cloth</h5>
+                <div class="f-star">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                </div>
+                <h4>₹649</h4>
+                <i class="fa-solid fa-heart like-btn"></i>
+                <div class="f-cart">
+                    <h5>Add to Cart</h5>
+                </div>
+            </div>
+            <div class="f-box" onclick="window.location.href='s-product.html';">
+                <div class="f-img f-img-4">
+                </div>
+                <p>Puma</p>
+                <h5>Casual Baby Frock</h5>
+                <div class="f-star">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <h4>₹1099</h4>
+                <i class="fa-solid fa-heart like-btn"></i>
+                <div class="f-cart">
+                    <h5>Add to Cart</h5>
+                </div>
+            </div>
+            <div class="f-box" onclick="window.location.href='s-product.html';">
+                <div class="f-img f-img-5">
+                </div>
+                <p>adidas</p>
+                <h5>Formal Kids cloth</h5>
+                <div class="f-star">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                </div>
+                <h4>₹649</h4>
+                <i class="fa-solid fa-heart like-btn"></i>
+                <div class="f-cart">
+                    <h5>Add to Cart</h5>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SUBSCRIBE -->
+
+    <section class="subscribe" id="subscribe">
+        <div class="sub-detail">
+            <h3>Sign Up for newsletters</h3>
+            <h5>Get all updates about our latest shop and <span>special offers</span></h5>
+        </div>
+        <div class="sub-input">
+            <input type="text" placeholder="Your email address">
+            <button class="btn btn-s">SIGN UP</button>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer class="footer" id="footer">
+        <div class="footer-container">
+            <img src="main logo.png" alt="">
+            <h2>CONTACT</h2>
+            <p><strong>Address : </strong>Shaheen Bagh, Jamia Nagar, New Delhi</p>
+            <p><strong>PIN Code : </strong>110025</p>
+            <p><strong>Phone : </strong>+91 9918 811 554, -91 8787 006 628</p>
+            <p><strong>Timing Hours : </strong>10:00 - 18:00, Mon - Sat</p>
+            <h2 class="f-us">FOLLOW US</h2>
+            <div class="f-social">
+                <i class="fa-brands fa-facebook"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-twitter"></i>
+                <i class="fa-brands fa-pinterest"></i>
+            </div>
+        </div>
+        <div class="footer-container">
+            <h2>ABOUT</h2>
+            <a href="#">About Us</a>
+            <a href="#">Delivery Information</a>
+            <a href="#">FAQs</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Term & Condition</a>
+            <a href="#">Contact Us</a>
+            <a href="#">Service Center</a>
+        </div>
+        <div class="footer-container">
+            <h2>MY ACCOUNT</h2>
+            <a href="#">Sign In</a>
+            <a href="#">View Cart</a>
+            <a href="#">My Whislist</a>
+            <a href="#">Track My Order</a>
+            <a href="#">Help</a>
+            <a href="#">Voucher Code</a>
+            <a href="#">Sell on Fashion</a>
+            <a href="#">My Refferals</a>
+        </div>
+        <div class="footer-container">
+            <h2>INSTALL APP</h2>
+            <p>From Google Play and App Store</p>
+            <div class="app-logo">
+                <img src="play.jpg" alt="">
+                <img src="app.jpg" alt="">
+            </div>
+            <p>Secure Payment GAteways</p>
+            <img src="pay.png" class="pay" alt="">
+        </div>
+    </footer>
+
+    <!-- COPYRIGHT -->
+
+    <section class="copyright" id="copyright">
+        <p class="center">Copyright (c) 2024 | <span>Women's FASHION Store</span> Made by<span> ARSHAD </span>| All Right Reserved</p>
+    </section>
+
+    <!-- SCRIPT TAG -->
+    <script src="script.js"></script>
+
+</body>
+</html>
